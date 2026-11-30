@@ -58,7 +58,7 @@ const HeroLoopBackground = () => {
     { type: "video", src: osakaIntroVideo, alt: "Osaka Intro" },
     { type: "video", src: dcVideo, alt: "DC" },
     { type: "video", src: phillyVideo, alt: "Philly" },
-    { type: "image", src: seoulBg, alt: "Seoul" },
+    { type: "image", src: img3dworld, alt: "3D World" },
     { type: "image", src: imgKobeShoes, alt: "Kobe Shoes" },
   ];
 
