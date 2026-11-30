@@ -5,10 +5,10 @@
 
 @font-face {
   font-family: "ErodedPersonalUse";
-  src: url("/src/fonts/ERODED PERSONAL USE.ttf") format("truetype");
+  src: url("/fonts/eroded-personal-use.ttf") format("truetype");
   font-weight: normal;
   font-style: normal;
-  font-display: swap;
+  font-display: block;
 }
 
 /* --- Hide default browser cursor globally --- */
@@ -143,7 +143,9 @@ body:has(a:hover, button:hover, [role="button"]:hover, .cursor-pointer:hover)
   -moz-osx-font-smoothing: grayscale;
 }
 
-* {
+*,
+*::before,
+*::after {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
