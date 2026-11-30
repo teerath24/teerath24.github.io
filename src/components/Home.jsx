@@ -1,9 +1,16 @@
 import React, { useState, useEffect, useRef } from "react";
 import Footer from "./Footer";
-import heroVideo from "./hero.mp4";
 import seoulIntroVideo from "../images/seoul_intro.mp4";
 import manilaVideo from "../images/manilaa.mp4";
 import hanoiVideo from "../images/hanoi.MP4";
+import busanIntroVideo from "../images/busan_intro.mp4";
+import dcVideo from "../images/DC.mp4";
+import kyotoIntroVideo from "../images/kyoto.mp4";
+import mtlVideo from "../images/MTL.mp4";
+import ntIntroVideo from "../images/NT_intro.mp4";
+import nycVideo from "../images/NYC.mp4";
+import osakaIntroVideo from "../images/osaka_intro.mp4";
+import phillyVideo from "../images/philly.mp4";
 import seoulBg from "../images/seoul.png";
 
 // --- Toolkit Real Images ---
@@ -28,6 +35,78 @@ import imgPokeball from "../images/pokeball.png";
 import imgBridge from "../images/bridge.png";
 import imgShrooms from "../images/shrooms.png";
 import useScrollReveal from "../hooks/useScrollReveal";
+
+// --- Hero Horizontal Looping Background ---
+const HeroLoopBackground = () => {
+  const row1 = [
+    { type: "video", src: seoulIntroVideo, alt: "Seoul Intro" },
+    { type: "video", src: busanIntroVideo, alt: "Busan Intro" },
+    { type: "video", src: nycVideo, alt: "NYC" },
+    { type: "video", src: mtlVideo, alt: "Montreal" },
+    { type: "image", src: imgPokeball, alt: "Pokeball" },
+  ];
+
+  const row2 = [
+    { type: "video", src: manilaVideo, alt: "Manila" },
+    { type: "video", src: hanoiVideo, alt: "Hanoi" },
+    { type: "video", src: ntIntroVideo, alt: "Nha Trang Intro" },
+    { type: "video", src: kyotoIntroVideo, alt: "Kyoto" },
+    { type: "image", src: imgXwing, alt: "X-Wing" },
+  ];
+
+  const row3 = [
+    { type: "video", src: osakaIntroVideo, alt: "Osaka Intro" },
+    { type: "video", src: dcVideo, alt: "DC" },
+    { type: "video", src: phillyVideo, alt: "Philly" },
+    { type: "image", src: seoulBg, alt: "Seoul" },
+    { type: "image", src: imgKobeShoes, alt: "Kobe Shoes" },
+  ];
+
+  const renderTrack = (items, animClass) => {
+    const doubled = [...items, ...items];
+    return (
+      <div className="w-full overflow-hidden">
+        <div className={`flex w-max gap-4 sm:gap-6 ${animClass}`}>
+          {doubled.map((item, i) => (
+            <div
+              key={i}
+              className="w-56 sm:w-72 md:w-80 lg:w-96 aspect-video rounded-2xl overflow-hidden bg-zinc-900 border border-white/10 flex-shrink-0 shadow-2xl"
+            >
+              {item.type === "video" ? (
+                <video
+                  src={item.src}
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+                  preload="auto"
+                  className="w-full h-full object-cover opacity-80"
+                />
+              ) : (
+                <img
+                  src={item.src}
+                  alt={item.alt}
+                  className="w-full h-full object-cover opacity-80"
+                />
+              )}
+            </div>
+          ))}
+        </div>
+      </div>
+    );
+  };
+
+  return (
+    <div className="absolute inset-0 z-10 w-full h-full overflow-hidden flex flex-col justify-center gap-4 sm:gap-6 py-4 opacity-55">
+      {renderTrack(row1, "animate-[heroLoopLeft_38s_linear_infinite]")}
+      {renderTrack(row2, "animate-[heroLoopRight_44s_linear_infinite]")}
+      {renderTrack(row3, "animate-[heroLoopLeft_42s_linear_infinite]")}
+
+      {/* Vignette & Readability Overlay */}
+      <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/45 to-black/70 pointer-events-none" />
+    </div>
+  );
+};
 
 // --- More Work Button ---
 const MoreWorkButton = ({ text, href }) => {
@@ -188,7 +267,7 @@ const ProjectCard = ({
 // --- Parallax Video Showcase Section ---
 const ParallaxVideoShowcase = () => {
   const [scrollY, setScrollY] = useState(0);
-  const [activeVideo, setActiveVideo] = useState(null); // Lightbox Modal State
+  const [activeVideo, setActiveVideo] = useState(null);
   const sectionRef = useRef(null);
 
   useEffect(() => {
@@ -228,7 +307,6 @@ const ParallaxVideoShowcase = () => {
       ref={sectionRef}
       className="relative w-full py-28 sm:py-36 overflow-hidden border-none outline-none m-0 p-0"
     >
-      {/* 🏙️ RESTORED PARALLAX BACKGROUND IMAGE */}
       <div
         className="absolute inset-0 bg-cover bg-center -z-10 h-full scale-110 transition-transform duration-75 ease-out"
         style={{
@@ -238,7 +316,6 @@ const ParallaxVideoShowcase = () => {
       />
 
       <div className="w-full max-w-[1450px] mx-auto px-6 sm:px-12 relative z-10">
-        {/* Title Block with Black "VIEW ALL WORK →" link */}
         <div className="flex flex-col sm:flex-row justify-between items-start sm:items-end mb-12 sm:mb-16 gap-4">
           <div>
             <h2 className="text-4xl sm:text-6xl lg:text-7xl font-light tracking-tight text-black">
@@ -259,7 +336,6 @@ const ParallaxVideoShowcase = () => {
           </a>
         </div>
 
-        {/* 🎬 3 WIDESCREEN VIDEO SHOWCASE GRID */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-10">
           {videos.map((vid, idx) => (
             <div
@@ -279,7 +355,6 @@ const ParallaxVideoShowcase = () => {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent opacity-80 group-hover:opacity-60 transition-opacity" />
 
-                {/* Video Title Overlay Only */}
                 <div className="absolute bottom-0 left-0 right-0 p-6 flex justify-between items-end">
                   <h3 className="text-xl sm:text-2xl font-bold text-white tracking-wide">
                     {vid.title}
@@ -301,7 +376,6 @@ const ParallaxVideoShowcase = () => {
         </div>
       </div>
 
-      {/* 🪟 YOUTUBE EMBED LIGHTBOX MODAL */}
       {activeVideo && (
         <div
           className="fixed inset-0 z-[99999] bg-black/90 backdrop-blur-md flex items-center justify-center p-4 sm:p-8 animate-fadeIn"
@@ -311,7 +385,6 @@ const ParallaxVideoShowcase = () => {
             className="relative w-full max-w-5xl bg-zinc-950 rounded-2xl overflow-hidden shadow-2xl border border-white/10"
             onClick={(e) => e.stopPropagation()}
           >
-            {/* Modal Header */}
             <div className="flex items-center justify-between px-6 py-4 bg-black/80 border-b border-white/10">
               <h3 className="text-white font-mono text-sm tracking-wider">
                 {activeVideo.title}
@@ -324,7 +397,6 @@ const ParallaxVideoShowcase = () => {
               </button>
             </div>
 
-            {/* YouTube Full Video Embed */}
             <div className="relative w-full aspect-video bg-black flex items-center justify-center">
               <iframe
                 src={activeVideo.embedUrl}
@@ -470,7 +542,6 @@ const ScrollingGallery = () => {
 
   return (
     <div className="w-full bg-white py-12 md:py-20 overflow-hidden">
-      {/* Mobile View */}
       <div className="md:hidden px-4">
         <div className="flex flex-col gap-4 max-w-md mx-auto">
           {[...row1, ...row2].map((img, idx) => (
@@ -487,7 +558,6 @@ const ScrollingGallery = () => {
         </div>
       </div>
 
-      {/* Desktop View */}
       <div className="hidden md:block">
         <div className="max-w-[1900px] mx-auto px-8">
           <div className="mb-10 flex gap-10 justify-center">
@@ -536,7 +606,6 @@ const Home = () => {
 
   const [hoveredProject, setHoveredProject] = useState(null);
   const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
-  const videoRef = useRef(null);
 
   useEffect(() => {
     let rafId;
@@ -551,14 +620,6 @@ const Home = () => {
       window.removeEventListener("mousemove", handleMouse);
       if (rafId) cancelAnimationFrame(rafId);
     };
-  }, []);
-
-  useEffect(() => {
-    if (videoRef.current) {
-      videoRef.current.play().catch((error) => {
-        console.log("Autoplay prevented:", error);
-      });
-    }
   }, []);
 
   const projects = [
@@ -640,29 +701,20 @@ const Home = () => {
                   </span>
                 </div>
               </div>
-              {/* VIDEO BACKGROUND CONTAINER */}
-              <div className="absolute inset-0 z-10 w-full h-full overflow-hidden">
-                <video
-                  ref={videoRef}
-                  src={heroVideo}
-                  autoPlay
-                  loop
-                  muted
-                  playsInline
-                  preload="auto"
-                  className="w-full h-full object-cover filter contrast-[1.1] saturate-[1.2]"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-black/30 pointer-events-none" />
-              </div>
+
+              {/* HORIZONTAL LOOPING BACKGROUND */}
+              <HeroLoopBackground />
+
               {/* CENTER HEADLINE OVERLAY */}
-              <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-20 text-center pointer-events-none px-4">
-                <h1 className="text-4xl sm:text-6xl md:text-7xl font-bold tracking-tight text-white drop-shadow-2xl">
-                  Teerath Bajaj
+              <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-20 text-center pointer-events-none px-4 w-full max-w-5xl">
+                <h1 className="saigon-hero-title text-5xl sm:text-7xl md:text-8xl lg:text-9xl font-normal uppercase tracking-tight text-white drop-shadow-2xl leading-none">
+                  teerath bajaj
                 </h1>
-                <p className="mt-3 text-sm sm:text-lg text-gray-300 font-mono tracking-widest uppercase drop-shadow">
+                <p className="mt-4 text-sm sm:text-lg text-gray-300 font-mono tracking-widest uppercase drop-shadow">
                   Video Editor • UI/UX Designer • Frontend Developer
                 </p>
               </div>
+
               {/* BOTTOM HUD TIMELINE BAR */}
               <div className="absolute bottom-0 left-0 right-0 z-30 px-6 py-4 bg-gradient-to-t from-black via-black/80 to-transparent flex justify-between items-center text-[11px] font-mono text-gray-400">
                 <span className="text-[#1E90FF] font-semibold tracking-wider">
@@ -774,11 +826,26 @@ const Home = () => {
         </div>
       )}
 
-      {/* Keyframes for Sprocket Movement */}
+      {/* Keyframes & Eroded Display Title */}
       <style>{`
+.saigon-hero-title {
+  font-family: "ErodedPersonalUse", Impact, "Arial Black", sans-serif;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  color: #ffffff;
+}
+
         @keyframes sprocketScroll {
           0% { transform: translateY(0); }
           100% { transform: translateY(-50%); }
+        }
+        @keyframes heroLoopLeft {
+          0% { transform: translateX(0); }
+          100% { transform: translateX(-50%); }
+        }
+        @keyframes heroLoopRight {
+          0% { transform: translateX(-50%); }
+          100% { transform: translateX(0); }
         }
       `}</style>
     </div>

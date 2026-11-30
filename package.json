@@ -10,7 +10,8 @@
     "preview": "vite preview",
     "init-tailwind": "tailwindcss init -p",
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist"
+    "deploy": "gh-pages -d dist --dotfiles --no-history",
+    "ship": "git add . && git commit -m \"update\" && git push origin main && npm run deploy"
   },
   "dependencies": {
     "@emailjs/browser": "^4.4.1",

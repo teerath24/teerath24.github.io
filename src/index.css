@@ -3,6 +3,14 @@
 @tailwind components;
 @tailwind utilities;
 
+@font-face {
+  font-family: "ErodedPersonalUse";
+  src: url("/src/fonts/ERODED PERSONAL USE.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
 /* --- Hide default browser cursor globally --- */
 html,
 body,

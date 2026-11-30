@@ -623,16 +623,16 @@ const Work = () => {
                         onClick={() => setActiveFilter("all")}
                       />
                       <FilterButton
-                        text="Design & Dev"
-                        count={filterCounts.design}
-                        isActive={activeFilter === "design"}
-                        onClick={() => setActiveFilter("design")}
-                      />
-                      <FilterButton
                         text="Video Editing"
                         count={filterCounts.video}
                         isActive={activeFilter === "video"}
                         onClick={() => setActiveFilter("video")}
+                      />
+                      <FilterButton
+                        text="Design & Dev"
+                        count={filterCounts.design}
+                        isActive={activeFilter === "design"}
+                        onClick={() => setActiveFilter("design")}
                       />
                     </div>
 
@@ -658,9 +658,38 @@ const Work = () => {
                   )}
                 </div>
 
+                {/* --- VIDEO EDITING SECTION --- */}
+                {(activeFilter === "all" || activeFilter === "video") && (
+                  <div className="mb-24">
+                    {activeFilter === "all" && (
+                      <div className="flex flex-col md:flex-row items-start md:items-center gap-6 mb-12">
+                        {/* Responsive Header Row with Thumbnail Image */}
+                        <div className="flex items-center gap-4 w-full md:flex-1">
+                          <div className="w-16 h-16 sm:w-20 sm:h-20 md:w-24 md:h-24 rounded-full overflow-hidden bg-gray-200 flex-shrink-0 shadow-md">
+                            <img
+                              src={clockedOutImg}
+                              alt="Clocked Out"
+                              className="w-full h-full object-cover"
+                            />
+                          </div>
+                          <div className="hidden md:block flex-1 h-px bg-gray-300" />
+                        </div>
+                        <h2 className="text-xl sm:text-2xl md:text-3xl font-light text-gray-400 uppercase tracking-wider sm:tracking-widest leading-snug">
+                          Video Editing
+                        </h2>
+                      </div>
+                    )}
+                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 md:gap-16">
+                      {videoProjects.map((video, i) => (
+                        <VideoCard key={video.id} video={video} index={i} />
+                      ))}
+                    </div>
+                  </div>
+                )}
+
                 {/* --- DESIGN PROJECTS SECTION --- */}
                 {(activeFilter === "all" || activeFilter === "design") && (
-                  <div className="mb-24">
+                  <div>
                     {activeFilter === "all" && (
                       <h2 className="text-2xl sm:text-3xl font-light text-gray-400 uppercase tracking-widest mb-8">
                         Design & Development
@@ -699,35 +728,6 @@ const Work = () => {
                         ))}
                       </div>
                     )}
-                  </div>
-                )}
-
-                {/* --- VIDEO EDITING SECTION --- */}
-                {(activeFilter === "all" || activeFilter === "video") && (
-                  <div>
-                    {activeFilter === "all" && (
-                      <div className="flex flex-col md:flex-row items-start md:items-center gap-6 mb-12">
-                        {/* Responsive Header Row with Thumbnail Image */}
-                        <div className="flex items-center gap-4 w-full md:flex-1">
-                          <div className="w-16 h-16 sm:w-20 sm:h-20 md:w-24 md:h-24 rounded-full overflow-hidden bg-gray-200 flex-shrink-0 shadow-md">
-                            <img
-                              src={clockedOutImg}
-                              alt="Clocked Out"
-                              className="w-full h-full object-cover"
-                            />
-                          </div>
-                          <div className="hidden md:block flex-1 h-px bg-gray-300" />
-                        </div>
-                        <h2 className="text-xl sm:text-2xl md:text-3xl font-light text-gray-400 uppercase tracking-wider sm:tracking-widest leading-snug">
-                          Video Editing
-                        </h2>
-                      </div>
-                    )}
-                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 md:gap-16">
-                      {videoProjects.map((video, i) => (
-                        <VideoCard key={video.id} video={video} index={i} />
-                      ))}
-                    </div>
                   </div>
                 )}
               </div>
