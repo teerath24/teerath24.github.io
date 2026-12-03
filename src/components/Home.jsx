@@ -57,9 +57,9 @@ const HeroLoopBackground = () => {
   const row3 = [
     { type: "video", src: osakaIntroVideo, alt: "Osaka Intro" },
     { type: "video", src: dcVideo, alt: "DC" },
+    { type: "image", src: imgKobeShoes, alt: "Kobe Shoes" },
     { type: "video", src: phillyVideo, alt: "Philly" },
     { type: "image", src: img3dworld, alt: "3D World" },
-    { type: "image", src: imgKobeShoes, alt: "Kobe Shoes" },
   ];
 
   const renderTrack = (items, animClass) => {
