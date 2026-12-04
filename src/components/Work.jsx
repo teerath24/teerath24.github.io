@@ -235,7 +235,7 @@ const FilterButton = ({ text, count, isActive, onClick }) => {
 
   const handleMouseMove = (e) => {
     if (ref.current) {
-      if (rafId.current) cancelAnimationFrame(rafId.current);
+      if (rafId.current) cancelAnimationFrame(rafId);
       rafId.current = requestAnimationFrame(() => {
         const rect = ref.current.getBoundingClientRect();
         const x = e.clientX - rect.left - rect.width / 2;
@@ -291,7 +291,7 @@ const ViewToggle = ({ view, onToggle }) => {
 
   const handleListMouseMove = (e) => {
     if (listRef.current) {
-      if (rafId.current) cancelAnimationFrame(rafId.current);
+      if (rafId.current) cancelAnimationFrame(rafId);
       rafId.current = requestAnimationFrame(() => {
         const rect = listRef.current.getBoundingClientRect();
         const x = e.clientX - rect.left - rect.width / 2;
@@ -303,7 +303,7 @@ const ViewToggle = ({ view, onToggle }) => {
 
   const handleGridMouseMove = (e) => {
     if (gridRef.current) {
-      if (rafId.current) cancelAnimationFrame(rafId.current);
+      if (rafId.current) cancelAnimationFrame(rafId);
       rafId.current = requestAnimationFrame(() => {
         const rect = gridRef.current.getBoundingClientRect();
         const x = e.clientX - rect.left - rect.width / 2;
@@ -487,6 +487,14 @@ const Work = () => {
   ];
 
   const videoProjects = [
+    {
+      id: 107,
+      youtubeId: "FHy47HIlit4",
+      band: "DA NANG VILLA",
+      song: "Modern 3-Story Villa in Da Nang | Real Estate Video Showcase",
+      time: "0:46",
+      category: "video",
+    },
     {
       id: 100,
       youtubeId: "npuUYpq2Sew",

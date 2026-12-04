@@ -2,7 +2,8 @@ import React, { useState, useEffect, useRef } from "react";
 import Footer from "./Footer";
 import seoulIntroVideo from "../images/seoul_intro.mp4";
 import manilaVideo from "../images/manilaa.mp4";
-import hanoiVideo from "../images/hanoi.MP4";
+//import hanoiVideo from "../images/hanoi.MP4";
+import danangVillaVideo from "../images/danang_villa.mp4";
 import busanIntroVideo from "../images/busan_intro.mp4";
 import dcVideo from "../images/DC.mp4";
 import kyotoIntroVideo from "../images/kyoto.mp4";
@@ -48,7 +49,7 @@ const HeroLoopBackground = () => {
 
   const row2 = [
     { type: "video", src: manilaVideo, alt: "Manila" },
-    { type: "video", src: hanoiVideo, alt: "Hanoi" },
+    { type: "video", src: danangVillaVideo, alt: "Da Nang Villa" },
     { type: "video", src: ntIntroVideo, alt: "Nha Trang Intro" },
     { type: "video", src: kyotoIntroVideo, alt: "Kyoto" },
     { type: "image", src: imgXwing, alt: "X-Wing" },
@@ -296,9 +297,9 @@ const ParallaxVideoShowcase = () => {
         "https://www.youtube.com/embed/W042glN63pE?start=552&autoplay=1",
     },
     {
-      title: "HANOI, VIETNAM",
-      src: hanoiVideo,
-      embedUrl: "https://www.youtube.com/embed/fo4qF35U6N0?start=34&autoplay=1",
+      title: "DA NANG VILLA TOUR",
+      src: danangVillaVideo,
+      embedUrl: "https://www.youtube.com/embed/FHy47HIlit4?autoplay=1",
     },
   ];
 
