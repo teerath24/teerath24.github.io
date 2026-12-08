@@ -435,6 +435,13 @@ const toolkitItems = [
       "hover:bg-sky-500/10 hover:border-sky-500/30 hover:shadow-sky-500/10",
   },
   {
+    name: "Figma",
+    img: figmaImg,
+    accent:
+      "hover:bg-rose-500/10 hover:border-rose-500/30 hover:shadow-rose-500/10",
+  },
+
+  {
     name: "Claude",
     img: claudeImg,
     accent:
@@ -452,12 +459,7 @@ const toolkitItems = [
     accent:
       "hover:bg-teal-500/10 hover:border-teal-500/30 hover:shadow-teal-500/10",
   },
-  {
-    name: "Figma",
-    img: figmaImg,
-    accent:
-      "hover:bg-rose-500/10 hover:border-rose-500/30 hover:shadow-rose-500/10",
-  },
+
   {
     name: "JavaScript",
     img: jsImg,
