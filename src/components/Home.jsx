@@ -542,12 +542,12 @@ const ScrollingGallery = () => {
   const row2 = [imgBridge, imgPokeball, imgDodgers, imgShrooms];
 
   return (
-    <div className="w-full bg-white py-12 md:py-20 overflow-hidden">
+    <div className="w-full bg-white py-12 md:py-16 overflow-hidden">
       <div className="md:hidden px-4">
-        <div className="flex flex-col gap-4 max-w-md mx-auto">
+        <div className="flex flex-col gap-3.5 max-w-sm mx-auto">
           {[...row1, ...row2].map((img, idx) => (
             <div key={idx} className="w-full">
-              <div className="w-full bg-gray-200 rounded-xl p-2 shadow-lg">
+              <div className="w-full bg-gray-200 rounded-xl p-2 shadow-md">
                 <img
                   src={img}
                   alt={`Project ${idx + 1}`}
@@ -561,35 +561,35 @@ const ScrollingGallery = () => {
 
       <div className="hidden md:block">
         <div className="max-w-[1900px] mx-auto px-8">
-          <div className="mb-10 flex gap-10 justify-center">
+          <div className="mb-8 flex gap-8 justify-center">
             {row1.map((img, idx) => (
               <div
                 key={idx}
-                className="transition-transform duration-100 ease-out w-[350px] lg:w-[400px] xl:w-[450px] flex-shrink-0"
+                className="transition-transform duration-100 ease-out w-[280px] lg:w-[335px] xl:w-[365px] flex-shrink-0"
                 style={{ transform: `translateX(${scrollOffset}px)` }}
               >
-                <div className="w-full bg-gray-200 rounded-2xl p-3 shadow-lg">
+                <div className="w-full bg-gray-200 rounded-xl p-2.5 shadow-md">
                   <img
                     src={img}
                     alt={`Project ${idx + 1}`}
-                    className="w-full h-auto aspect-[4/3] object-contain rounded-xl"
+                    className="w-full h-auto aspect-[4/3] object-contain rounded-lg"
                   />
                 </div>
               </div>
             ))}
           </div>
-          <div className="flex gap-10 justify-center">
+          <div className="flex gap-8 justify-center">
             {row2.map((img, idx) => (
               <div
                 key={idx}
-                className="transition-transform duration-100 ease-out w-[350px] lg:w-[400px] xl:w-[450px] flex-shrink-0"
+                className="transition-transform duration-100 ease-out w-[280px] lg:w-[335px] xl:w-[365px] flex-shrink-0"
                 style={{ transform: `translateX(${-scrollOffset}px)` }}
               >
-                <div className="w-full bg-gray-200 rounded-2xl p-3 shadow-lg">
+                <div className="w-full bg-gray-200 rounded-xl p-2.5 shadow-md">
                   <img
                     src={img}
                     alt={`Project ${idx + 5}`}
-                    className="w-full h-auto aspect-[4/3] object-contain rounded-xl"
+                    className="w-full h-auto aspect-[4/3] object-contain rounded-lg"
                   />
                 </div>
               </div>
