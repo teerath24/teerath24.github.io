@@ -320,7 +320,7 @@ const ParallaxVideoShowcase = () => {
         <div className="flex flex-col sm:flex-row justify-between items-start sm:items-end mb-12 sm:mb-16 gap-4">
           <div>
             <h2 className="text-4xl sm:text-6xl lg:text-7xl font-light tracking-tight text-black">
-              Video Work
+              VISUAL STORIES
             </h2>
           </div>
           <a
