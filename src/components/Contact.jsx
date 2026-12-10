@@ -288,7 +288,7 @@ const Contact = () => {
                             name="name"
                             value={formData.name}
                             onChange={handleChange}
-                            placeholder="Joe Shmo *"
+                            placeholder="Kai Lin *"
                             className="w-full bg-transparent border-none outline-none text-gray-400 text-base sm:text-lg placeholder-gray-600"
                           />
                         </div>
@@ -307,7 +307,7 @@ const Contact = () => {
                             name="email"
                             value={formData.email}
                             onChange={handleChange}
-                            placeholder="joe@shmo.com *"
+                            placeholder="kai@halidefilms.co *"
                             className="w-full bg-transparent border-none outline-none text-gray-400 text-base sm:text-lg placeholder-gray-600"
                           />
                         </div>
@@ -326,7 +326,7 @@ const Contact = () => {
                             name="organization"
                             value={formData.organization}
                             onChange={handleChange}
-                            placeholder="Joe & Shmo ®"
+                            placeholder="Halide Films ®"
                             className="w-full bg-transparent border-none outline-none text-gray-400 text-base sm:text-lg placeholder-gray-600"
                           />
                         </div>
@@ -345,7 +345,7 @@ const Contact = () => {
                             name="services"
                             value={formData.services}
                             onChange={handleChange}
-                            placeholder="Video Edit, Web Design, Web Development ..."
+                            placeholder="Commercial Edit, Web Design, Portfolio Site ..."
                             className="w-full bg-transparent border-none outline-none text-gray-400 text-base sm:text-lg placeholder-gray-600"
                           />
                         </div>

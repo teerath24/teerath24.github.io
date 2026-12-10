@@ -158,6 +158,7 @@ const VideoCard = ({ video, index }) => {
       style={{ transitionDelay: `${index * 0.15}s` }}
     >
       <div
+        data-clickable
         className="relative w-full aspect-video rounded-2xl overflow-hidden bg-gray-900 cursor-pointer group"
         onMouseEnter={() => setHovered(true)}
         onMouseLeave={() => setHovered(false)}

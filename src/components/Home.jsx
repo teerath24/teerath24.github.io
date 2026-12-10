@@ -471,7 +471,7 @@ const toolkitItems = [
 
 const MyToolkitSection = () => {
   return (
-    <div className="w-full bg-white py-16 sm:py-24 px-6 md:px-16 border-t border-gray-200">
+    <div className="w-full bg-[#f5f5f5] py-16 sm:py-24 px-6 md:px-16 border-t border-gray-200">
       <div className="max-w-7xl mx-auto">
         <p className="text-3xl text-gray-500 uppercase tracking-wider mb-4 md:mb-6 animate-on-scroll">
           MY TOOLKIT
@@ -545,7 +545,7 @@ const ScrollingGallery = () => {
   const row2 = [imgBridge, imgPokeball, imgDodgers, imgShrooms];
 
   return (
-    <div className="w-full bg-white py-12 md:py-16 overflow-hidden">
+    <div className="w-full bg-[#f5f5f5] py-12 md:py-16 overflow-hidden">
       <div className="md:hidden px-4">
         <div className="flex flex-col gap-3.5 max-w-sm mx-auto">
           {[...row1, ...row2].map((img, idx) => (
@@ -729,7 +729,7 @@ const Home = () => {
             </div>
 
             {/* Light Mode Work Section */}
-            <div className="min-h-screen bg-white relative py-12 sm:py-16 md:py-24">
+            <div className="min-h-screen bg-[#f5f5f5] relative py-12 sm:py-16 md:py-24">
               <div className="max-w-7xl mx-auto px-4 sm:px-8 md:px-16">
                 <>
                   <div className="flex flex-col lg:flex-row justify-between items-start lg:items-center mb-12 md:mb-16 gap-8 md:gap-12 animate-on-scroll">
