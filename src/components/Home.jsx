@@ -341,6 +341,7 @@ const ParallaxVideoShowcase = () => {
           {videos.map((vid, idx) => (
             <div
               key={idx}
+              data-clickable
               onClick={() => setActiveVideo(vid)}
               className="group relative block rounded-2xl overflow-hidden bg-black border-0 shadow-2xl transition-all duration-500 hover:scale-[1.03] cursor-pointer"
             >
