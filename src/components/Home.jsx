@@ -286,6 +286,11 @@ const ParallaxVideoShowcase = () => {
 
   const videos = [
     {
+      title: "DA NANG VILLA TOUR",
+      src: danangVillaVideo,
+      embedUrl: "https://www.youtube.com/embed/FHy47HIlit4?autoplay=1",
+    },
+    {
       title: "SEOUL, SOUTH KOREA",
       src: seoulIntroVideo,
       embedUrl: "https://www.youtube.com/embed/npuUYpq2Sew?autoplay=1",
@@ -295,11 +300,6 @@ const ParallaxVideoShowcase = () => {
       src: manilaVideo,
       embedUrl:
         "https://www.youtube.com/embed/W042glN63pE?start=552&autoplay=1",
-    },
-    {
-      title: "DA NANG VILLA TOUR",
-      src: danangVillaVideo,
-      embedUrl: "https://www.youtube.com/embed/FHy47HIlit4?autoplay=1",
     },
   ];
 
