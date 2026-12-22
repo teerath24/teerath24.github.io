@@ -296,10 +296,9 @@ const ParallaxVideoShowcase = () => {
       embedUrl: "https://www.youtube.com/embed/npuUYpq2Sew?autoplay=1",
     },
     {
-      title: "MANILA, PHILIPPINES",
-      src: manilaVideo,
-      embedUrl:
-        "https://www.youtube.com/embed/W042glN63pE?start=552&autoplay=1",
+      title: "NHA TRANG, VIETNAM",
+      src: ntIntroVideo,
+      embedUrl: "https://www.youtube.com/embed/RRjq5QVat9w?start=28&autoplay=1",
     },
   ];
 
