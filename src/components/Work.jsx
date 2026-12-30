@@ -489,6 +489,14 @@ const Work = () => {
 
   const videoProjects = [
     {
+      id: 108,
+      youtubeId: "L8LptBg7zCc",
+      band: "D-LOG COLOR GRADING",
+      song: "DJI Osmo Pocket 4 10-Bit D-Log Before & After | DaVinci Resolve",
+      time: "1:41", // update if your final cut length differs
+      category: "video",
+    },
+    {
       id: 107,
       youtubeId: "FHy47HIlit4",
       band: "DA NANG VILLA",

@@ -13,6 +13,7 @@ import nycVideo from "../images/NYC.mp4";
 import osakaIntroVideo from "../images/osaka_intro.mp4";
 import phillyVideo from "../images/philly.mp4";
 import seoulBg from "../images/seoul.png";
+import colorGradeVideo from "../images/colorGrade.mp4";
 
 // --- Toolkit Real Images ---
 import davinciImg from "../images/davinciResolve.png";
@@ -291,14 +292,14 @@ const ParallaxVideoShowcase = () => {
       embedUrl: "https://www.youtube.com/embed/FHy47HIlit4?autoplay=1",
     },
     {
+      title: "D-LOG COLOR GRADING",
+      src: colorGradeVideo,
+      embedUrl: "https://www.youtube.com/embed/L8LptBg7zCc?autoplay=1",
+    },
+    {
       title: "SEOUL, SOUTH KOREA",
       src: seoulIntroVideo,
       embedUrl: "https://www.youtube.com/embed/npuUYpq2Sew?autoplay=1",
-    },
-    {
-      title: "NHA TRANG, VIETNAM",
-      src: ntIntroVideo,
-      embedUrl: "https://www.youtube.com/embed/RRjq5QVat9w?start=28&autoplay=1",
     },
   ];
 
