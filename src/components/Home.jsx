@@ -13,7 +13,7 @@ import nycVideo from "../images/NYC.mp4";
 import osakaIntroVideo from "../images/osaka_intro.mp4";
 import phillyVideo from "../images/philly.mp4";
 import seoulBg from "../images/seoul.png";
-import colorGradeVideo from "../images/colorGrade.mp4";
+import colorGradeVideo from "../images/colorGrader.mp4";
 
 // --- Toolkit Real Images ---
 import davinciImg from "../images/davinciResolve.png";

@@ -493,7 +493,7 @@ const Work = () => {
       youtubeId: "L8LptBg7zCc",
       band: "D-LOG COLOR GRADING",
       song: "DJI Osmo Pocket 4 10-Bit D-Log Before & After | DaVinci Resolve",
-      time: "1:41", // update if your final cut length differs
+      time: "1:41",
       category: "video",
     },
     {
