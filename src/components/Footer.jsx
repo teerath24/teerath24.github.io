@@ -102,11 +102,11 @@ const Footer = () => {
               />
             </div>
             <div>
-              <h2 className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-light leading-tight mb-2">
+              <h2 className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-light leading-tight mb-2">
                 Let's work
               </h2>
-              <h2 className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-light leading-tight">
-                t o g e t h e r
+              <h2 className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-light leading-tight tracking-[0.22em] sm:tracking-[0.28em] whitespace-nowrap">
+                together
               </h2>
             </div>
           </div>
